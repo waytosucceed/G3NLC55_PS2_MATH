@@ -1,0 +1,177 @@
+{
+  "heading": "Equivalent Amounts",
+  "topics": [
+    {
+        "heading": "Equivalent Amounts",
+        "questions": [
+  {
+    "questionNo": 1,
+    "question": "What is the equivalent of this?<br><img width='60%' src='./assests/images/11.png'>",
+    "options": [
+      { "text": "$4" },
+      { "text": "$5" },
+      { "text": "$6" },
+      { "text": "$7" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 2,
+    "question": "What is the equivalent of this?<br><img width='80%' src='./assests/images/12.png'>",
+    "options": [
+      { "text": "$5" },
+      { "text": "$10" },
+      { "text": "$15" },
+      { "text": "$20" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 3,
+    "question": "What is the equivalent of this?<br><img width='50%' src='./assests/images/13.png'>",
+    "options": [
+      { "text": "100¢" },
+      { "text": "1000¢" },
+      { "text": "$1" },
+      { "text": "$100" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 4,
+    "question": "What is the equivalent of this?<br><img width='60%' src='./assests/images/14.png'>",
+    "options": [
+      { "text": "$8" },
+      { "text": "$10" },
+      { "text": "$12" },
+      { "text": "$15" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 5,
+    "question": "What is the equivalent of this?<br><img width='50%' src='./assests/images/15.png'>",
+    "options": [
+      { "text": "$10" },
+      { "text": "$15" },
+      { "text": "$20" },
+      { "text": "$25" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 6,
+    "question": "What is the equivalent of this?<br><img width='80%' src='./assests/images/16.png'>",
+    "options": [
+      { "text": "$10" },
+      { "text": "$15" },
+      { "text": "$20" },
+      { "text": "$25" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 7,
+    "question": "What is the equivalent of this?<br><img width='80%' src='./assests/images/17.png'>",
+    "options": [
+      { "text": "$8" },
+      { "text": "$10" },
+      { "text": "$12" },
+      { "text": "$15" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 8,
+    "question": "What is the equivalent of this?<br><img width='50%' src='./assests/images/18.png'>",
+    "options": [
+      { "text": "$15" },
+      { "text": "$20" },
+      { "text": "$25" },
+      { "text": "$30" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 9,
+    "question": "What is the equivalent of this?<br><img width='70%' src='./assests/images/19.png'>",
+    "options": [
+      { "text": "$20" },
+      { "text": "$25" },
+      { "text": "$30" },
+      { "text": "$35" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 10,
+    "question": "What is the equivalent of this?<br><img width='50%' src='./assests/images/20.png'>",
+    "options": [
+      { "text": "$5" },
+      { "text": "$25" },
+      { "text": "$50" },
+      { "text": "$100" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 11,
+    "question": "What is the equivalent of this?<br><img width='80%' src='./assests/images/21.png'>",
+    "options": [
+      { "text": "$20" },
+      { "text": "$30" },
+      { "text": "$40" },
+      { "text": "$50" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 12,
+    "question": "What is the equivalent of this?<br><img width='50%' src='./assests/images/22.png'>",
+    "options": [
+      { "text": "$50" },
+      { "text": "$100" },
+      { "text": "$200" },
+      { "text": "$500" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 13,
+    "question": "What is the equivalent of this?<br><img width='60%' src='./assests/images/23.png'>",
+    "options": [
+      { "text": "$10" },
+      { "text": "$15" },
+      { "text": "$20" },
+      { "text": "$25" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 14,
+    "question": "What is the equivalent of this?<br><img width='60%' src='./assests/images/24.png'>",
+    "options": [
+      { "text": "$15" },
+      { "text": "$20" },
+      { "text": "$25" },
+      { "text": "$30" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 15,
+    "question": "What is the equivalent of this?<br><img width='60%' src='./assests/images/25.png'>",
+    "options": [
+      { "text": "$40" },
+      { "text": "$50" },
+      { "text": "$60" },
+      { "text": "$70" }
+    ],
+    "answer": 1
+  }
+]
+
+
+      }
+  ]
+}
